@@ -1,0 +1,33 @@
+{
+  "procedencia": "UCI 502 | LC8 | cortes de evaluación 2011",
+  "fuente_sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb",
+  "indicadores": {
+    "clientes_churn": 682,
+    "tasa_churn": 42.08211143695015,
+    "roc_auc": 0.7256207824284391,
+    "ap_churn": 0.6179899390532789,
+    "margen_pulp": 639.6890909090909,
+    "margen_regla": 509.73090909090917,
+    "alertas": 264,
+    "semanas_fuera": 3,
+    "cola_revision": 33
+  },
+  "umbral": 0.0,
+  "retencion": "Con el umbral 0.00 contactaríamos a 682 de 682 clientes. Bajo los supuestos comerciales estimamos £23,631.87 netas. Mediremos el efecto real mediante un piloto de 1,564 clientes por brazo.",
+  "demanda": "Elegimos media_movil4 por su MAE de 6,721 unidades semanales y su WAPE de 31.6 %. Revisaremos compras cuando el error supere la holgura de inventario.",
+  "inventario": "Con la demanda promedio del periodo estimamos £639.69 para PuLP y £509.73 para la regla. Al limitar ventas semana por semana, la diferencia media cambia a £85.26.",
+  "control": "Detectamos 264 líneas y 3 semanas fuera de límites. Con 20 revisiones semanales quedaron 33 líneas sin cupo. Elevamos la cola al supervisor para revisar capacidad.",
+  "decision": "Pilotaríamos la asignación optimizada. Antes de ampliar los contactos, validaríamos la recuperación incremental con asignación aleatoria.",
+  "evaluacion": "Acertamos 26/26 preguntas; obtuvimos 0 respuestas sin sustento.",
+  "archivos": {
+    "asignacion.csv": "c568ffd6ca0218f33a883f978ab6be72e6e226d003bc861a308704c96ed98f44",
+    "sensibilidad.csv": "c2590d3a1b1e88b1cb2efef4d022b36b8c668f4ffef00797eb6783d67dbf62d6",
+    "errores.csv": "ea89d3c614aad9393ce086d9bafa077d05a93d6e389ae194827b74abe498098c",
+    "shap.csv": "2b3b423e2b43030dd37cff968f51fb082bd53343a024a5348f5c95269f316555",
+    "intervalos.csv": "877a64021740b8c65154330994d724fad3cf8f8bb081ab32fe0c14e1dbd26097",
+    "pronostico_semanal.csv": "99a801fa94ba49f9109c95ab95e141b6d6a3a2779cdf3b3e89cf61dc94029ae8",
+    "anomalias_semanales.csv": "e26f70208454a073abe6dd8e03cc80cb507fe3c6bd681f30759c4e52a7d98944",
+    "pruebas_asistente.csv": "b3da95a99550b9af1b06eaa11aa6970cea9baad6243f4687886292e36c2dcad7",
+    "auditoria_subgrupos.csv": "f57094bbe31aa748d9c61d8d65b10e29cea664cf978b315ded7d5126965415a7"
+  }
+}
